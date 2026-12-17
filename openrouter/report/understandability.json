@@ -1,0 +1,340 @@
+{
+  "models": [
+    "grok-4.7",
+    "claude-opus-5.5",
+    "gemini-4-neon",
+    "gpt-6.3-astra"
+  ],
+  "short_names": {
+    "grok-4.7": "Grok",
+    "claude-opus-5.5": "Claude",
+    "gemini-4-neon": "Gemini",
+    "gpt-6.3-astra": "Astra"
+  },
+  "reverse_by_describer": [
+    {
+      "describer": "grok-4.7",
+      "display_name": "Grok",
+      "own_correct": 11,
+      "own_total": 20,
+      "own_accuracy": 0.55,
+      "avg_others_understand": 0.7833333333333333,
+      "by_owner": {
+        "grok-4.7": {
+          "correct": 11,
+          "total": 20,
+          "accuracy": 0.55
+        },
+        "claude-opus-5.5": {
+          "correct": 18,
+          "total": 20,
+          "accuracy": 0.9
+        },
+        "gemini-4-neon": {
+          "correct": 17,
+          "total": 20,
+          "accuracy": 0.85
+        },
+        "gpt-6.3-astra": {
+          "correct": 12,
+          "total": 20,
+          "accuracy": 0.6
+        }
+      }
+    },
+    {
+      "describer": "claude-opus-5.5",
+      "display_name": "Claude",
+      "own_correct": 20,
+      "own_total": 20,
+      "own_accuracy": 1.0,
+      "avg_others_understand": 0.9,
+      "by_owner": {
+        "grok-4.7": {
+          "correct": 17,
+          "total": 20,
+          "accuracy": 0.85
+        },
+        "claude-opus-5.5": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        "gemini-4-neon": {
+          "correct": 18,
+          "total": 20,
+          "accuracy": 0.9
+        },
+        "gpt-6.3-astra": {
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        }
+      }
+    },
+    {
+      "describer": "gemini-4-neon",
+      "display_name": "Gemini",
+      "own_correct": 18,
+      "own_total": 20,
+      "own_accuracy": 0.9,
+      "avg_others_understand": 0.8666666666666667,
+      "by_owner": {
+        "grok-4.7": {
+          "correct": 15,
+          "total": 20,
+          "accuracy": 0.75
+        },
+        "claude-opus-5.5": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        "gemini-4-neon": {
+          "correct": 18,
+          "total": 20,
+          "accuracy": 0.9
+        },
+        "gpt-6.3-astra": {
+          "correct": 17,
+          "total": 20,
+          "accuracy": 0.85
+        }
+      }
+    },
+    {
+      "describer": "gpt-6.3-astra",
+      "display_name": "Astra",
+      "own_correct": 19,
+      "own_total": 20,
+      "own_accuracy": 0.95,
+      "avg_others_understand": 0.9666666666666667,
+      "by_owner": {
+        "grok-4.7": {
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        },
+        "claude-opus-5.5": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        "gemini-4-neon": {
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        },
+        "gpt-6.3-astra": {
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        }
+      }
+    }
+  ],
+  "forward_by_owner": [
+    {
+      "list_owner": "grok-4.7",
+      "display_name": "Grok",
+      "own_accuracy": 0.55,
+      "avg_others_accuracy": 0.85,
+      "by_describer": {
+        "grok-4.7": {
+          "correct": 11,
+          "total": 20,
+          "accuracy": 0.55
+        },
+        "claude-opus-5.5": {
+          "correct": 17,
+          "total": 20,
+          "accuracy": 0.85
+        },
+        "gemini-4-neon": {
+          "correct": 15,
+          "total": 20,
+          "accuracy": 0.75
+        },
+        "gpt-6.3-astra": {
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        }
+      }
+    },
+    {
+      "list_owner": "claude-opus-5.5",
+      "display_name": "Claude",
+      "own_accuracy": 1.0,
+      "avg_others_accuracy": 0.9666666666666667,
+      "by_describer": {
+        "grok-4.7": {
+          "correct": 18,
+          "total": 20,
+          "accuracy": 0.9
+        },
+        "claude-opus-5.5": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        "gemini-4-neon": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        "gpt-6.3-astra": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        }
+      }
+    },
+    {
+      "list_owner": "gemini-4-neon",
+      "display_name": "Gemini",
+      "own_accuracy": 0.9,
+      "avg_others_accuracy": 0.9,
+      "by_describer": {
+        "grok-4.7": {
+          "correct": 17,
+          "total": 20,
+          "accuracy": 0.85
+        },
+        "claude-opus-5.5": {
+          "correct": 18,
+          "total": 20,
+          "accuracy": 0.9
+        },
+        "gemini-4-neon": {
+          "correct": 18,
+          "total": 20,
+          "accuracy": 0.9
+        },
+        "gpt-6.3-astra": {
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        }
+      }
+    },
+    {
+      "list_owner": "gpt-6.3-astra",
+      "display_name": "Astra",
+      "own_accuracy": 0.95,
+      "avg_others_accuracy": 0.7999999999999999,
+      "by_describer": {
+        "grok-4.7": {
+          "correct": 12,
+          "total": 20,
+          "accuracy": 0.6
+        },
+        "claude-opus-5.5": {
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        },
+        "gemini-4-neon": {
+          "correct": 17,
+          "total": 20,
+          "accuracy": 0.85
+        },
+        "gpt-6.3-astra": {
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        }
+      }
+    }
+  ],
+  "matrix_describer_x_owner": {
+    "grok-4.7": {
+      "grok-4.7": {
+        "correct": 11,
+        "total": 20,
+        "accuracy": 0.55
+      },
+      "claude-opus-5.5": {
+        "correct": 18,
+        "total": 20,
+        "accuracy": 0.9
+      },
+      "gemini-4-neon": {
+        "correct": 17,
+        "total": 20,
+        "accuracy": 0.85
+      },
+      "gpt-6.3-astra": {
+        "correct": 12,
+        "total": 20,
+        "accuracy": 0.6
+      }
+    },
+    "claude-opus-5.5": {
+      "grok-4.7": {
+        "correct": 17,
+        "total": 20,
+        "accuracy": 0.85
+      },
+      "claude-opus-5.5": {
+        "correct": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "gemini-4-neon": {
+        "correct": 18,
+        "total": 20,
+        "accuracy": 0.9
+      },
+      "gpt-6.3-astra": {
+        "correct": 19,
+        "total": 20,
+        "accuracy": 0.95
+      }
+    },
+    "gemini-4-neon": {
+      "grok-4.7": {
+        "correct": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "claude-opus-5.5": {
+        "correct": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "gemini-4-neon": {
+        "correct": 18,
+        "total": 20,
+        "accuracy": 0.9
+      },
+      "gpt-6.3-astra": {
+        "correct": 17,
+        "total": 20,
+        "accuracy": 0.85
+      }
+    },
+    "gpt-6.3-astra": {
+      "grok-4.7": {
+        "correct": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "claude-opus-5.5": {
+        "correct": 20,
+        "total": 20,
+        "accuracy": 1.0
+      },
+      "gemini-4-neon": {
+        "correct": 19,
+        "total": 20,
+        "accuracy": 0.95
+      },
+      "gpt-6.3-astra": {
+        "correct": 19,
+        "total": 20,
+        "accuracy": 0.95
+      }
+    }
+  }
+}

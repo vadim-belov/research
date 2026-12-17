@@ -1,0 +1,16 @@
+область,модели,категорий
+G,только Grok,7
+C,только Claude,3
+N,только Gemini,3
+A,только Astra,6
+GC,Grok ∩ Claude,5
+GN,Grok ∩ Gemini,1
+GA,Grok ∩ Astra,0
+CN,Claude ∩ Gemini,1
+CA,Claude ∩ Astra,0
+NA,Gemini ∩ Astra,3
+GCN,Grok ∩ Claude ∩ Gemini,1
+GCA,Grok ∩ Claude ∩ Astra,0
+GNA,Grok ∩ Gemini ∩ Astra,1
+CNA,Claude ∩ Gemini ∩ Astra,5
+GCNA,все четыре,5

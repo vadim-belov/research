@@ -1,0 +1,16 @@
+область,модели,понятий
+G,только Grok,67
+C,только Claude,29
+N,только Gemini,35
+A,только Astra,51
+GC,Grok ∩ Claude,11
+GN,Grok ∩ Gemini,10
+GA,Grok ∩ Astra,4
+CN,Claude ∩ Gemini,18
+CA,Claude ∩ Astra,21
+NA,Gemini ∩ Astra,15
+GCN,Grok ∩ Claude ∩ Gemini,27
+GCA,Grok ∩ Claude ∩ Astra,12
+GNA,Grok ∩ Gemini ∩ Astra,9
+CNA,Claude ∩ Gemini ∩ Astra,29
+GCNA,все четыре,148
